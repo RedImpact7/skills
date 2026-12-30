@@ -1,6 +1,6 @@
 ---
 name: game-builder
-description: Quality checklist for building games - 34 named techniques covering realistic visuals, character animation, and performance. Use whenever the user asks to build, prototype, improve, or fix a game (browser, Three.js, WebGL/WebGPU, Unity, Godot, Blender assets), and when they say a game looks fake, moves stiffly, lags, has low FPS, or is too large to download, even if they name no technique.
+description: Quality checklist for building games - 34 named techniques covering realistic visuals, character animation, and performance, plus a guide to choosing engines and asset tools. Use whenever the user asks to build, prototype, improve, or fix a game (browser, Three.js, WebGL/WebGPU, Unity, Godot, Blender assets), and when they say a game looks fake, moves stiffly, lags, has low FPS, or is too large to download, even if they name no technique.
 ---
 
 # Game Builder
@@ -11,7 +11,7 @@ Apply every technique that has something to act on in this game. Skip one only w
 
 ## Workflow
 
-1. **Scope.** Settle the core loop, camera, controls, target device and FPS. Default: Three.js in the browser, 60 FPS on a mid-range laptop, keyboard plus touch.
+1. **Scope.** Settle the core loop, camera, controls, target device and FPS. Default: Three.js in the browser, 60 FPS on a mid-range laptop, keyboard plus touch. To choose an engine, physics, or asset tool, read `references/tools.md`.
 2. **Make it playable first** with placeholder shapes. Good graphics do not rescue a dull loop.
 3. **Build in the performance structure** that is costly to retrofit: seeded generation, instancing, pooling, shared materials.
 4. **Animate** the characters or vehicles. Read `references/animation.md`.
